@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T11:30:35.988363+00:00",
+  "generated": "2026-12-19T10:55:45.484005+00:00",
   "version": "4.0",
   "summary": {
     "raven_found": 347,
@@ -111,7 +111,7 @@
       "country": "UK",
       "category": "auction",
       "score": 46,
-      "commercial_score": 59,
+      "commercial_score": 61,
       "tier": "T2",
       "signals": [
         "auction",
@@ -124,8 +124,8 @@
       "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
       "evidence_confidence": "Medium",
       "estimated_fee_gbp": 3000,
-      "repeat_signal": false,
-      "discovered": "2026-12-18T11:30:35.483597+00:00",
+      "repeat_signal": true,
+      "discovered": "2026-12-19T10:55:44.980896+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -180,7 +180,7 @@
       "evidence_confidence": "Medium",
       "estimated_fee_gbp": 3000,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.255653+00:00",
+      "discovered": "2026-12-19T10:55:42.114215+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -233,7 +233,7 @@
       "evidence_confidence": "Medium",
       "estimated_fee_gbp": 3000,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.255381+00:00",
+      "discovered": "2026-12-19T10:55:42.114082+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -286,7 +286,7 @@
       "evidence_confidence": "Medium",
       "estimated_fee_gbp": 3000,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.254846+00:00",
+      "discovered": "2026-12-19T10:55:42.113819+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -336,7 +336,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 3000,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.384643+00:00",
+      "discovered": "2026-12-19T10:55:38.867640+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -388,13 +388,66 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 3000,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.384586+00:00",
+      "discovered": "2026-12-19T10:55:38.867609+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
         "signals": [
           "distress"
         ],
+        "investor_mandate": "Unmatched; check investor-specific requirements",
+        "asking_price_gbp": null,
+        "opening_offer_gbp": null,
+        "maximum_offer_gbp": null,
+        "verified_resale_value_gbp": null,
+        "refurbishment_gbp": null,
+        "contingency_gbp": null,
+        "finance_and_holding_gbp": null,
+        "purchase_and_sale_costs_gbp": null,
+        "investor_profit_gbp": null,
+        "sourcing_fee_gbp": null,
+        "verification": "Unverified; do not infer offers, valuations or profits from search text",
+        "research_steps": [
+          "Historical listings and price changes",
+          "Legal holds, title and defects",
+          "Independently evidenced sold comparables",
+          "Full refurbishment, taxes, finance and exit costs",
+          "Investor mandate and maximum viable acquisition price",
+          "Agent negotiation and counteroffer potential"
+        ],
+        "agent_contacted": false,
+        "offer_sent": false,
+        "investor_release_approved": false,
+        "deadline_rule": "Expired deadline does not establish sold status",
+        "negotiation_status": "Investigation candidate; no authorised offer"
+      }
+    },
+    {
+      "id": "b813800aaddd8948",
+      "title": "Registration Opens 06/01 17:30 (GMT) 50 High Street, Kings Lynn, PE30 1BE, United Kingdom Guide Price £100,000+ Long leasehold, town centre residential development - with planning permission (x4 flats) 4 Beds 4 Baths Dev",
+      "url": "https://bidx1.com/en/en-gb/auction/property/111173",
+      "source": "BidX1 UK",
+      "country": "UK",
+      "category": "auction",
+      "score": 39,
+      "commercial_score": 54,
+      "tier": "WATCH",
+      "signals": [
+        "auction",
+        "development",
+        "planning",
+        "residential development",
+        "site"
+      ],
+      "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
+      "evidence_confidence": "Medium",
+      "estimated_fee_gbp": 0,
+      "repeat_signal": true,
+      "discovered": "2026-12-19T10:55:44.981146+00:00",
+      "status": "new",
+      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
+      "negotiation_intelligence": {
+        "signals": [],
         "investor_mandate": "Unmatched; check investor-specific requirements",
         "asking_price_gbp": null,
         "opening_offer_gbp": null,
@@ -442,7 +495,7 @@
       "evidence_confidence": "Medium",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.255481+00:00",
+      "discovered": "2026-12-19T10:55:42.114124+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -494,7 +547,7 @@
       "evidence_confidence": "Medium",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.254929+00:00",
+      "discovered": "2026-12-19T10:55:42.113864+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -548,7 +601,7 @@
       "evidence_confidence": "Medium",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.253884+00:00",
+      "discovered": "2026-12-19T10:55:42.113293+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -601,7 +654,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.341089+00:00",
+      "discovered": "2026-12-19T10:55:26.299861+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -654,7 +707,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340846+00:00",
+      "discovered": "2026-12-19T10:55:26.299725+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -707,7 +760,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340264+00:00",
+      "discovered": "2026-12-19T10:55:26.299444+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -760,7 +813,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.339886+00:00",
+      "discovered": "2026-12-19T10:55:26.299246+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -813,7 +866,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.339338+00:00",
+      "discovered": "2026-12-19T10:55:26.298978+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -866,7 +919,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.344399+00:00",
+      "discovered": "2026-12-19T10:55:23.542603+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -917,7 +970,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657480+00:00",
+      "discovered": "2026-12-19T10:55:22.248792+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -969,66 +1022,13 @@
       "evidence_confidence": "Medium",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.484489+00:00",
+      "discovered": "2026-12-19T10:55:44.981371+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
         "signals": [
           "distress"
         ],
-        "investor_mandate": "Unmatched; check investor-specific requirements",
-        "asking_price_gbp": null,
-        "opening_offer_gbp": null,
-        "maximum_offer_gbp": null,
-        "verified_resale_value_gbp": null,
-        "refurbishment_gbp": null,
-        "contingency_gbp": null,
-        "finance_and_holding_gbp": null,
-        "purchase_and_sale_costs_gbp": null,
-        "investor_profit_gbp": null,
-        "sourcing_fee_gbp": null,
-        "verification": "Unverified; do not infer offers, valuations or profits from search text",
-        "research_steps": [
-          "Historical listings and price changes",
-          "Legal holds, title and defects",
-          "Independently evidenced sold comparables",
-          "Full refurbishment, taxes, finance and exit costs",
-          "Investor mandate and maximum viable acquisition price",
-          "Agent negotiation and counteroffer potential"
-        ],
-        "agent_contacted": false,
-        "offer_sent": false,
-        "investor_release_approved": false,
-        "deadline_rule": "Expired deadline does not establish sold status",
-        "negotiation_status": "Investigation candidate; no authorised offer"
-      }
-    },
-    {
-      "id": "b813800aaddd8948",
-      "title": "Registration Opens 06/01 17:30 (GMT) 50 High Street, Kings Lynn, PE30 1BE, United Kingdom Guide Price £100,000+ Long leasehold, town centre residential development - with planning permission (x4 flats) 4 Beds 4 Baths Dev",
-      "url": "https://bidx1.com/en/en-gb/auction/property/111173",
-      "source": "BidX1 UK",
-      "country": "UK",
-      "category": "auction",
-      "score": 39,
-      "commercial_score": 52,
-      "tier": "WATCH",
-      "signals": [
-        "auction",
-        "development",
-        "planning",
-        "residential development",
-        "site"
-      ],
-      "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
-      "evidence_confidence": "Medium",
-      "estimated_fee_gbp": 0,
-      "repeat_signal": false,
-      "discovered": "2026-12-18T11:30:35.483954+00:00",
-      "status": "new",
-      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
-      "negotiation_intelligence": {
-        "signals": [],
         "investor_mandate": "Unmatched; check investor-specific requirements",
         "asking_price_gbp": null,
         "opening_offer_gbp": null,
@@ -1076,7 +1076,7 @@
       "evidence_confidence": "Medium",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.255735+00:00",
+      "discovered": "2026-12-19T10:55:42.114258+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1128,7 +1128,7 @@
       "evidence_confidence": "Medium",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.255097+00:00",
+      "discovered": "2026-12-19T10:55:42.113952+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1180,59 +1180,7 @@
       "evidence_confidence": "Medium",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.254332+00:00",
-      "status": "new",
-      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
-      "negotiation_intelligence": {
-        "signals": [],
-        "investor_mandate": "Unmatched; check investor-specific requirements",
-        "asking_price_gbp": null,
-        "opening_offer_gbp": null,
-        "maximum_offer_gbp": null,
-        "verified_resale_value_gbp": null,
-        "refurbishment_gbp": null,
-        "contingency_gbp": null,
-        "finance_and_holding_gbp": null,
-        "purchase_and_sale_costs_gbp": null,
-        "investor_profit_gbp": null,
-        "sourcing_fee_gbp": null,
-        "verification": "Unverified; do not infer offers, valuations or profits from search text",
-        "research_steps": [
-          "Historical listings and price changes",
-          "Legal holds, title and defects",
-          "Independently evidenced sold comparables",
-          "Full refurbishment, taxes, finance and exit costs",
-          "Investor mandate and maximum viable acquisition price",
-          "Agent negotiation and counteroffer potential"
-        ],
-        "agent_contacted": false,
-        "offer_sent": false,
-        "investor_release_approved": false,
-        "deadline_rule": "Expired deadline does not establish sold status",
-        "negotiation_status": "Investigation candidate; no authorised offer"
-      }
-    },
-    {
-      "id": "049d53a05325bfd2",
-      "title": "Registration Opens 06/01 17:30 (GMT) 185-189 Sheffield Road Barnsley, S70 4DE, United Kingdom Guide Price £200,000 + Freehold, two inter-connecting office buildings totaling about 525 sq m (5,648 sq. ft) Mixed Use Commer",
-      "url": "https://bidx1.com/en/en-gb/auction/property/111849",
-      "source": "BidX1 UK",
-      "country": "UK",
-      "category": "auction",
-      "score": 35,
-      "commercial_score": 50,
-      "tier": "WATCH",
-      "signals": [
-        "auction",
-        "commercial",
-        "mixed use",
-        "office"
-      ],
-      "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
-      "evidence_confidence": "Medium",
-      "estimated_fee_gbp": 0,
-      "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.484201+00:00",
+      "discovered": "2026-12-19T10:55:42.113551+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1283,7 +1231,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.255832+00:00",
+      "discovered": "2026-12-19T10:55:42.114303+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1336,7 +1284,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.255202+00:00",
+      "discovered": "2026-12-19T10:55:42.113997+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1389,7 +1337,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.255015+00:00",
+      "discovered": "2026-12-19T10:55:42.113909+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1442,7 +1390,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.254684+00:00",
+      "discovered": "2026-12-19T10:55:42.113729+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1493,7 +1441,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.254244+00:00",
+      "discovered": "2026-12-19T10:55:42.113503+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1546,7 +1494,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.254156+00:00",
+      "discovered": "2026-12-19T10:55:42.113454+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1598,7 +1546,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.385110+00:00",
+      "discovered": "2026-12-19T10:55:38.867887+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1650,7 +1598,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.384984+00:00",
+      "discovered": "2026-12-19T10:55:38.867824+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1702,7 +1650,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657403+00:00",
+      "discovered": "2026-12-19T10:55:22.248763+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1755,7 +1703,7 @@
       "evidence_confidence": "Medium",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.646040+00:00",
+      "discovered": "2026-12-19T10:55:21.010032+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1806,7 +1754,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.255294+00:00",
+      "discovered": "2026-12-19T10:55:42.114039+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1859,7 +1807,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.254520+00:00",
+      "discovered": "2026-12-19T10:55:42.113642+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1910,7 +1858,58 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.253604+00:00",
+      "discovered": "2026-12-19T10:55:42.113139+00:00",
+      "status": "new",
+      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
+      "negotiation_intelligence": {
+        "signals": [],
+        "investor_mandate": "Unmatched; check investor-specific requirements",
+        "asking_price_gbp": null,
+        "opening_offer_gbp": null,
+        "maximum_offer_gbp": null,
+        "verified_resale_value_gbp": null,
+        "refurbishment_gbp": null,
+        "contingency_gbp": null,
+        "finance_and_holding_gbp": null,
+        "purchase_and_sale_costs_gbp": null,
+        "investor_profit_gbp": null,
+        "sourcing_fee_gbp": null,
+        "verification": "Unverified; do not infer offers, valuations or profits from search text",
+        "research_steps": [
+          "Historical listings and price changes",
+          "Legal holds, title and defects",
+          "Independently evidenced sold comparables",
+          "Full refurbishment, taxes, finance and exit costs",
+          "Investor mandate and maximum viable acquisition price",
+          "Agent negotiation and counteroffer potential"
+        ],
+        "agent_contacted": false,
+        "offer_sent": false,
+        "investor_release_approved": false,
+        "deadline_rule": "Expired deadline does not establish sold status",
+        "negotiation_status": "Investigation candidate; no authorised offer"
+      }
+    },
+    {
+      "id": "4dc2b1061293dd75",
+      "title": "Registration Opens 06/01 17:30 (GMT) 186 Field End Road in Eastcote, Pinner HA5 1RF, United Kingdom Guide Price £225,000+ Freehold two storey commercial investment - currently producing £20,000 per annum (*1) Mixed Use C",
+      "url": "https://bidx1.com/en/en-gb/auction/property/110963",
+      "source": "BidX1 UK",
+      "country": "UK",
+      "category": "auction",
+      "score": 31,
+      "commercial_score": 46,
+      "tier": "WATCH",
+      "signals": [
+        "auction",
+        "commercial",
+        "mixed use"
+      ],
+      "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
+      "evidence_confidence": "Low",
+      "estimated_fee_gbp": 0,
+      "repeat_signal": true,
+      "discovered": "2026-12-19T10:55:44.981099+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -1959,7 +1958,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.384885+00:00",
+      "discovered": "2026-12-19T10:55:38.867769+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2010,7 +2009,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.384799+00:00",
+      "discovered": "2026-12-19T10:55:38.867723+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2061,7 +2060,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.384748+00:00",
+      "discovered": "2026-12-19T10:55:38.867697+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2112,7 +2111,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.384694+00:00",
+      "discovered": "2026-12-19T10:55:38.867667+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2163,7 +2162,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.384470+00:00",
+      "discovered": "2026-12-19T10:55:38.867552+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2214,7 +2213,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.384401+00:00",
+      "discovered": "2026-12-19T10:55:38.867529+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2265,7 +2264,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.384327+00:00",
+      "discovered": "2026-12-19T10:55:38.867492+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2316,7 +2315,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.384275+00:00",
+      "discovered": "2026-12-19T10:55:38.867467+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2367,7 +2366,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.383586+00:00",
+      "discovered": "2026-12-19T10:55:38.867055+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2419,7 +2418,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.341184+00:00",
+      "discovered": "2026-12-19T10:55:26.299909+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2471,7 +2470,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.341138+00:00",
+      "discovered": "2026-12-19T10:55:26.299886+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2523,7 +2522,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.341040+00:00",
+      "discovered": "2026-12-19T10:55:26.299837+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2575,7 +2574,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.339737+00:00",
+      "discovered": "2026-12-19T10:55:26.299171+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2627,7 +2626,59 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.339665+00:00",
+      "discovered": "2026-12-19T10:55:26.299135+00:00",
+      "status": "new",
+      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
+      "negotiation_intelligence": {
+        "signals": [
+          "distress"
+        ],
+        "investor_mandate": "Unmatched; check investor-specific requirements",
+        "asking_price_gbp": null,
+        "opening_offer_gbp": null,
+        "maximum_offer_gbp": null,
+        "verified_resale_value_gbp": null,
+        "refurbishment_gbp": null,
+        "contingency_gbp": null,
+        "finance_and_holding_gbp": null,
+        "purchase_and_sale_costs_gbp": null,
+        "investor_profit_gbp": null,
+        "sourcing_fee_gbp": null,
+        "verification": "Unverified; do not infer offers, valuations or profits from search text",
+        "research_steps": [
+          "Historical listings and price changes",
+          "Legal holds, title and defects",
+          "Independently evidenced sold comparables",
+          "Full refurbishment, taxes, finance and exit costs",
+          "Investor mandate and maximum viable acquisition price",
+          "Agent negotiation and counteroffer potential"
+        ],
+        "agent_contacted": false,
+        "offer_sent": false,
+        "investor_release_approved": false,
+        "deadline_rule": "Expired deadline does not establish sold status",
+        "negotiation_status": "Investigation candidate; no authorised offer"
+      }
+    },
+    {
+      "id": "7a731dded9704d63",
+      "title": "Temporary closure of Bona Vacantia switchboard number",
+      "url": "https://www.gov.uk/government/news/temporary-closure-of-bona-vacantia-switchboard-number",
+      "source": "Bona Vacantia",
+      "country": "UK",
+      "category": "ownerless-assets",
+      "score": 30,
+      "commercial_score": 45,
+      "tier": "WATCH",
+      "signals": [
+        "government",
+        "vacant"
+      ],
+      "next_action": "Verify seller authority, availability, ownership and protected route to approach.",
+      "evidence_confidence": "Low",
+      "estimated_fee_gbp": 0,
+      "repeat_signal": true,
+      "discovered": "2026-12-19T10:55:26.298951+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2679,7 +2730,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.339232+00:00",
+      "discovered": "2026-12-19T10:55:26.298922+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2731,7 +2782,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.338413+00:00",
+      "discovered": "2026-12-19T10:55:26.298479+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2784,58 +2835,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:16.955771+00:00",
-      "status": "new",
-      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
-      "negotiation_intelligence": {
-        "signals": [],
-        "investor_mandate": "Unmatched; check investor-specific requirements",
-        "asking_price_gbp": null,
-        "opening_offer_gbp": null,
-        "maximum_offer_gbp": null,
-        "verified_resale_value_gbp": null,
-        "refurbishment_gbp": null,
-        "contingency_gbp": null,
-        "finance_and_holding_gbp": null,
-        "purchase_and_sale_costs_gbp": null,
-        "investor_profit_gbp": null,
-        "sourcing_fee_gbp": null,
-        "verification": "Unverified; do not infer offers, valuations or profits from search text",
-        "research_steps": [
-          "Historical listings and price changes",
-          "Legal holds, title and defects",
-          "Independently evidenced sold comparables",
-          "Full refurbishment, taxes, finance and exit costs",
-          "Investor mandate and maximum viable acquisition price",
-          "Agent negotiation and counteroffer potential"
-        ],
-        "agent_contacted": false,
-        "offer_sent": false,
-        "investor_release_approved": false,
-        "deadline_rule": "Expired deadline does not establish sold status",
-        "negotiation_status": "Investigation candidate; no authorised offer"
-      }
-    },
-    {
-      "id": "4dc2b1061293dd75",
-      "title": "Registration Opens 06/01 17:30 (GMT) 186 Field End Road in Eastcote, Pinner HA5 1RF, United Kingdom Guide Price £225,000+ Freehold two storey commercial investment - currently producing £20,000 per annum (*1) Mixed Use C",
-      "url": "https://bidx1.com/en/en-gb/auction/property/110963",
-      "source": "BidX1 UK",
-      "country": "UK",
-      "category": "auction",
-      "score": 31,
-      "commercial_score": 44,
-      "tier": "WATCH",
-      "signals": [
-        "auction",
-        "commercial",
-        "mixed use"
-      ],
-      "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
-      "evidence_confidence": "Low",
-      "estimated_fee_gbp": 0,
-      "repeat_signal": false,
-      "discovered": "2026-12-18T11:30:35.483867+00:00",
+      "discovered": "2026-12-19T10:55:20.164565+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2885,7 +2885,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.484683+00:00",
+      "discovered": "2026-12-19T10:55:44.981476+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2935,7 +2935,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.255568+00:00",
+      "discovered": "2026-12-19T10:55:42.114170+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -2985,7 +2985,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.254763+00:00",
+      "discovered": "2026-12-19T10:55:42.113772+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3035,7 +3035,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.254602+00:00",
+      "discovered": "2026-12-19T10:55:42.113685+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3085,7 +3085,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.254431+00:00",
+      "discovered": "2026-12-19T10:55:42.113596+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3135,7 +3135,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.254066+00:00",
+      "discovered": "2026-12-19T10:55:42.113404+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3185,7 +3185,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.253975+00:00",
+      "discovered": "2026-12-19T10:55:42.113344+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3237,7 +3237,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204604+00:00",
+      "discovered": "2026-12-19T10:55:28.896781+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3287,7 +3287,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.253104+00:00",
+      "discovered": "2026-12-19T10:55:27.804950+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3337,63 +3337,11 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.253054+00:00",
+      "discovered": "2026-12-19T10:55:27.804925+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
         "signals": [],
-        "investor_mandate": "Unmatched; check investor-specific requirements",
-        "asking_price_gbp": null,
-        "opening_offer_gbp": null,
-        "maximum_offer_gbp": null,
-        "verified_resale_value_gbp": null,
-        "refurbishment_gbp": null,
-        "contingency_gbp": null,
-        "finance_and_holding_gbp": null,
-        "purchase_and_sale_costs_gbp": null,
-        "investor_profit_gbp": null,
-        "sourcing_fee_gbp": null,
-        "verification": "Unverified; do not infer offers, valuations or profits from search text",
-        "research_steps": [
-          "Historical listings and price changes",
-          "Legal holds, title and defects",
-          "Independently evidenced sold comparables",
-          "Full refurbishment, taxes, finance and exit costs",
-          "Investor mandate and maximum viable acquisition price",
-          "Agent negotiation and counteroffer potential"
-        ],
-        "agent_contacted": false,
-        "offer_sent": false,
-        "investor_release_approved": false,
-        "deadline_rule": "Expired deadline does not establish sold status",
-        "negotiation_status": "Investigation candidate; no authorised offer"
-      }
-    },
-    {
-      "id": "7a731dded9704d63",
-      "title": "Temporary closure of Bona Vacantia switchboard number",
-      "url": "https://www.gov.uk/government/news/temporary-closure-of-bona-vacantia-switchboard-number",
-      "source": "Bona Vacantia",
-      "country": "UK",
-      "category": "ownerless-assets",
-      "score": 30,
-      "commercial_score": 43,
-      "tier": "WATCH",
-      "signals": [
-        "government",
-        "vacant"
-      ],
-      "next_action": "Verify seller authority, availability, ownership and protected route to approach.",
-      "evidence_confidence": "Low",
-      "estimated_fee_gbp": 0,
-      "repeat_signal": false,
-      "discovered": "2026-12-18T11:30:21.339287+00:00",
-      "status": "new",
-      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
-      "negotiation_intelligence": {
-        "signals": [
-          "distress"
-        ],
         "investor_mandate": "Unmatched; check investor-specific requirements",
         "asking_price_gbp": null,
         "opening_offer_gbp": null,
@@ -3439,7 +3387,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.647274+00:00",
+      "discovered": "2026-12-19T10:55:21.010681+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3489,7 +3437,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.646403+00:00",
+      "discovered": "2026-12-19T10:55:21.010218+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3539,7 +3487,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.645989+00:00",
+      "discovered": "2026-12-19T10:55:21.010004+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3589,7 +3537,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.645881+00:00",
+      "discovered": "2026-12-19T10:55:21.009946+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3639,7 +3587,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.645832+00:00",
+      "discovered": "2026-12-19T10:55:21.009919+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3689,7 +3637,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.645735+00:00",
+      "discovered": "2026-12-19T10:55:21.009864+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3739,7 +3687,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.485923+00:00",
+      "discovered": "2026-12-19T10:55:44.982125+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3789,7 +3737,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.485607+00:00",
+      "discovered": "2026-12-19T10:55:44.981956+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3839,7 +3787,57 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.485516+00:00",
+      "discovered": "2026-12-19T10:55:44.981908+00:00",
+      "status": "new",
+      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
+      "negotiation_intelligence": {
+        "signals": [],
+        "investor_mandate": "Unmatched; check investor-specific requirements",
+        "asking_price_gbp": null,
+        "opening_offer_gbp": null,
+        "maximum_offer_gbp": null,
+        "verified_resale_value_gbp": null,
+        "refurbishment_gbp": null,
+        "contingency_gbp": null,
+        "finance_and_holding_gbp": null,
+        "purchase_and_sale_costs_gbp": null,
+        "investor_profit_gbp": null,
+        "sourcing_fee_gbp": null,
+        "verification": "Unverified; do not infer offers, valuations or profits from search text",
+        "research_steps": [
+          "Historical listings and price changes",
+          "Legal holds, title and defects",
+          "Independently evidenced sold comparables",
+          "Full refurbishment, taxes, finance and exit costs",
+          "Investor mandate and maximum viable acquisition price",
+          "Agent negotiation and counteroffer potential"
+        ],
+        "agent_contacted": false,
+        "offer_sent": false,
+        "investor_release_approved": false,
+        "deadline_rule": "Expired deadline does not establish sold status",
+        "negotiation_status": "Investigation candidate; no authorised offer"
+      }
+    },
+    {
+      "id": "185d2e6a2e8ee282",
+      "title": "For Sale 3–5 North Street, Portslade, East Sussex, BN41 1DH, United Kingdom Available Freehold retail and residential ground rent investment producing approx £13,100 per annum. Apartment Commercial Auction",
+      "url": "https://bidx1.com/en/en-gb/auction/property/110389",
+      "source": "BidX1 UK",
+      "country": "UK",
+      "category": "auction",
+      "score": 27,
+      "commercial_score": 42,
+      "tier": "WATCH",
+      "signals": [
+        "auction",
+        "commercial"
+      ],
+      "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
+      "evidence_confidence": "Low",
+      "estimated_fee_gbp": 0,
+      "repeat_signal": true,
+      "discovered": "2026-12-19T10:55:44.980952+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3889,7 +3887,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.483388+00:00",
+      "discovered": "2026-12-19T10:55:44.980798+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3939,7 +3937,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.483283+00:00",
+      "discovered": "2026-12-19T10:55:44.980742+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -3989,7 +3987,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.483171+00:00",
+      "discovered": "2026-12-19T10:55:44.980675+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4039,7 +4037,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.483092+00:00",
+      "discovered": "2026-12-19T10:55:44.980619+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4089,7 +4087,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.771633+00:00",
+      "discovered": "2026-12-19T10:55:30.746000+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4139,7 +4137,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.771490+00:00",
+      "discovered": "2026-12-19T10:55:30.745927+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4189,7 +4187,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.768723+00:00",
+      "discovered": "2026-12-19T10:55:30.744472+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4239,7 +4237,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.254150+00:00",
+      "discovered": "2026-12-19T10:55:27.805493+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4289,7 +4287,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.252545+00:00",
+      "discovered": "2026-12-19T10:55:27.804659+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4339,7 +4337,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:16.956890+00:00",
+      "discovered": "2026-12-19T10:55:20.165156+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4389,63 +4387,13 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.484115+00:00",
+      "discovered": "2026-12-19T10:55:44.981236+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
         "signals": [
           "distress"
         ],
-        "investor_mandate": "Unmatched; check investor-specific requirements",
-        "asking_price_gbp": null,
-        "opening_offer_gbp": null,
-        "maximum_offer_gbp": null,
-        "verified_resale_value_gbp": null,
-        "refurbishment_gbp": null,
-        "contingency_gbp": null,
-        "finance_and_holding_gbp": null,
-        "purchase_and_sale_costs_gbp": null,
-        "investor_profit_gbp": null,
-        "sourcing_fee_gbp": null,
-        "verification": "Unverified; do not infer offers, valuations or profits from search text",
-        "research_steps": [
-          "Historical listings and price changes",
-          "Legal holds, title and defects",
-          "Independently evidenced sold comparables",
-          "Full refurbishment, taxes, finance and exit costs",
-          "Investor mandate and maximum viable acquisition price",
-          "Agent negotiation and counteroffer potential"
-        ],
-        "agent_contacted": false,
-        "offer_sent": false,
-        "investor_release_approved": false,
-        "deadline_rule": "Expired deadline does not establish sold status",
-        "negotiation_status": "Investigation candidate; no authorised offer"
-      }
-    },
-    {
-      "id": "185d2e6a2e8ee282",
-      "title": "For Sale 3–5 North Street, Portslade, East Sussex, BN41 1DH, United Kingdom Available Freehold retail and residential ground rent investment producing approx £13,100 per annum. Apartment Commercial Auction",
-      "url": "https://bidx1.com/en/en-gb/auction/property/110389",
-      "source": "BidX1 UK",
-      "country": "UK",
-      "category": "auction",
-      "score": 27,
-      "commercial_score": 40,
-      "tier": "WATCH",
-      "signals": [
-        "auction",
-        "commercial"
-      ],
-      "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
-      "evidence_confidence": "Low",
-      "estimated_fee_gbp": 0,
-      "repeat_signal": false,
-      "discovered": "2026-12-18T11:30:35.483690+00:00",
-      "status": "new",
-      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
-      "negotiation_intelligence": {
-        "signals": [],
         "investor_mandate": "Unmatched; check investor-specific requirements",
         "asking_price_gbp": null,
         "opening_offer_gbp": null,
@@ -4490,7 +4438,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.385159+00:00",
+      "discovered": "2026-12-19T10:55:38.867912+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4539,7 +4487,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.385031+00:00",
+      "discovered": "2026-12-19T10:55:38.867848+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4589,7 +4537,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.344565+00:00",
+      "discovered": "2026-12-19T10:55:23.542675+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4639,7 +4587,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:16.955822+00:00",
+      "discovered": "2026-12-19T10:55:20.164589+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4689,7 +4637,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.342013+00:00",
+      "discovered": "2026-12-19T10:55:26.300342+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4739,7 +4687,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340401+00:00",
+      "discovered": "2026-12-19T10:55:26.299514+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4789,7 +4737,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.339409+00:00",
+      "discovered": "2026-12-19T10:55:26.299018+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4839,7 +4787,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979764+00:00",
+      "discovered": "2026-12-19T10:55:24.192690+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4889,7 +4837,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.345444+00:00",
+      "discovered": "2026-12-19T10:55:23.543155+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4939,7 +4887,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.344469+00:00",
+      "discovered": "2026-12-19T10:55:23.542630+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -4989,7 +4937,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.344349+00:00",
+      "discovered": "2026-12-19T10:55:23.542575+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5039,7 +4987,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.343168+00:00",
+      "discovered": "2026-12-19T10:55:23.541670+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5089,7 +5037,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.658196+00:00",
+      "discovered": "2026-12-19T10:55:22.249175+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5139,7 +5087,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657789+00:00",
+      "discovered": "2026-12-19T10:55:22.248959+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5189,7 +5137,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657736+00:00",
+      "discovered": "2026-12-19T10:55:22.248934+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5239,7 +5187,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657247+00:00",
+      "discovered": "2026-12-19T10:55:22.248680+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5289,7 +5237,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.656702+00:00",
+      "discovered": "2026-12-19T10:55:22.248381+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5339,7 +5287,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.646168+00:00",
+      "discovered": "2026-12-19T10:55:21.010100+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5389,11 +5337,63 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.645611+00:00",
+      "discovered": "2026-12-19T10:55:21.009798+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
         "signals": [],
+        "investor_mandate": "Unmatched; check investor-specific requirements",
+        "asking_price_gbp": null,
+        "opening_offer_gbp": null,
+        "maximum_offer_gbp": null,
+        "verified_resale_value_gbp": null,
+        "refurbishment_gbp": null,
+        "contingency_gbp": null,
+        "finance_and_holding_gbp": null,
+        "purchase_and_sale_costs_gbp": null,
+        "investor_profit_gbp": null,
+        "sourcing_fee_gbp": null,
+        "verification": "Unverified; do not infer offers, valuations or profits from search text",
+        "research_steps": [
+          "Historical listings and price changes",
+          "Legal holds, title and defects",
+          "Independently evidenced sold comparables",
+          "Full refurbishment, taxes, finance and exit costs",
+          "Investor mandate and maximum viable acquisition price",
+          "Agent negotiation and counteroffer potential"
+        ],
+        "agent_contacted": false,
+        "offer_sent": false,
+        "investor_release_approved": false,
+        "deadline_rule": "Expired deadline does not establish sold status",
+        "negotiation_status": "Investigation candidate; no authorised offer"
+      }
+    },
+    {
+      "id": "d9ee6bc929060a78",
+      "title": "Registration Opens 06/01 17:30 (GMT) 11 Crown Square, Kirkbymoorside, YO62 6AY, United Kingdom Guide Price £200,000+ Listed Freehold 7 bedroom terraced house - vacant possession 7 Beds House Residential Auction",
+      "url": "https://bidx1.com/en/en-gb/auction/property/112002",
+      "source": "BidX1 UK",
+      "country": "UK",
+      "category": "auction",
+      "score": 30,
+      "commercial_score": 38,
+      "tier": "WATCH",
+      "signals": [
+        "auction",
+        "vacant"
+      ],
+      "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
+      "evidence_confidence": "Low",
+      "estimated_fee_gbp": 0,
+      "repeat_signal": false,
+      "discovered": "2026-12-19T10:55:44.981001+00:00",
+      "status": "new",
+      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
+      "negotiation_intelligence": {
+        "signals": [
+          "distress"
+        ],
         "investor_mandate": "Unmatched; check investor-specific requirements",
         "asking_price_gbp": null,
         "opening_offer_gbp": null,
@@ -5438,7 +5438,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.205651+00:00",
+      "discovered": "2026-12-19T10:55:28.897305+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5487,7 +5487,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.205495+00:00",
+      "discovered": "2026-12-19T10:55:28.897227+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5536,7 +5536,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.205249+00:00",
+      "discovered": "2026-12-19T10:55:28.897104+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5585,7 +5585,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.205199+00:00",
+      "discovered": "2026-12-19T10:55:28.897078+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5634,7 +5634,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.205149+00:00",
+      "discovered": "2026-12-19T10:55:28.897054+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5683,7 +5683,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204995+00:00",
+      "discovered": "2026-12-19T10:55:28.896973+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5732,7 +5732,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204928+00:00",
+      "discovered": "2026-12-19T10:55:28.896935+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5781,7 +5781,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204835+00:00",
+      "discovered": "2026-12-19T10:55:28.896889+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5830,7 +5830,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204735+00:00",
+      "discovered": "2026-12-19T10:55:28.896842+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5879,7 +5879,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204687+00:00",
+      "discovered": "2026-12-19T10:55:28.896822+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5928,7 +5928,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204645+00:00",
+      "discovered": "2026-12-19T10:55:28.896801+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -5977,7 +5977,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204559+00:00",
+      "discovered": "2026-12-19T10:55:28.896761+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6026,7 +6026,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204438+00:00",
+      "discovered": "2026-12-19T10:55:28.896707+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6075,7 +6075,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204377+00:00",
+      "discovered": "2026-12-19T10:55:28.896685+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6124,7 +6124,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204288+00:00",
+      "discovered": "2026-12-19T10:55:28.896640+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6173,7 +6173,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204248+00:00",
+      "discovered": "2026-12-19T10:55:28.896621+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6222,7 +6222,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204206+00:00",
+      "discovered": "2026-12-19T10:55:28.896602+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6271,7 +6271,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204163+00:00",
+      "discovered": "2026-12-19T10:55:28.896582+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6320,7 +6320,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204121+00:00",
+      "discovered": "2026-12-19T10:55:28.896562+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6369,7 +6369,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204051+00:00",
+      "discovered": "2026-12-19T10:55:28.896526+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6418,7 +6418,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.204006+00:00",
+      "discovered": "2026-12-19T10:55:28.896505+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6467,7 +6467,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.203957+00:00",
+      "discovered": "2026-12-19T10:55:28.896480+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6516,7 +6516,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:24.203727+00:00",
+      "discovered": "2026-12-19T10:55:28.896340+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6566,7 +6566,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657869+00:00",
+      "discovered": "2026-12-19T10:55:22.248999+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6616,7 +6616,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657356+00:00",
+      "discovered": "2026-12-19T10:55:22.248737+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6665,7 +6665,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.645926+00:00",
+      "discovered": "2026-12-19T10:55:21.009971+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6714,7 +6714,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.645663+00:00",
+      "discovered": "2026-12-19T10:55:21.009824+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6764,7 +6764,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769821+00:00",
+      "discovered": "2026-12-19T10:55:30.745029+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6813,7 +6813,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:20.583320+00:00",
+      "discovered": "2026-12-19T10:55:24.815206+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6864,7 +6864,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:16.956836+00:00",
+      "discovered": "2026-12-19T10:55:20.165124+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6913,7 +6913,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:16.956789+00:00",
+      "discovered": "2026-12-19T10:55:20.165099+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -6962,7 +6962,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:16.956616+00:00",
+      "discovered": "2026-12-19T10:55:20.165008+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7011,7 +7011,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:16.956568+00:00",
+      "discovered": "2026-12-19T10:55:20.164986+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7060,7 +7060,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:16.955987+00:00",
+      "discovered": "2026-12-19T10:55:20.164674+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7109,7 +7109,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:16.955342+00:00",
+      "discovered": "2026-12-19T10:55:20.164390+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7158,7 +7158,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:16.954849+00:00",
+      "discovered": "2026-12-19T10:55:20.164119+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7207,7 +7207,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.434636+00:00",
+      "discovered": "2026-12-19T10:55:34.057807+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7256,7 +7256,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:16.955936+00:00",
+      "discovered": "2026-12-19T10:55:20.164647+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7307,7 +7307,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.251058+00:00",
+      "discovered": "2026-12-19T10:55:27.803854+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7356,7 +7356,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340935+00:00",
+      "discovered": "2026-12-19T10:55:26.299769+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7407,7 +7407,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340476+00:00",
+      "discovered": "2026-12-19T10:55:26.299542+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7458,7 +7458,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340315+00:00",
+      "discovered": "2026-12-19T10:55:26.299469+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7509,7 +7509,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340214+00:00",
+      "discovered": "2026-12-19T10:55:26.299419+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7560,7 +7560,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340142+00:00",
+      "discovered": "2026-12-19T10:55:26.299375+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7611,7 +7611,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340043+00:00",
+      "discovered": "2026-12-19T10:55:26.299325+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7662,7 +7662,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.339939+00:00",
+      "discovered": "2026-12-19T10:55:26.299270+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7713,7 +7713,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.339837+00:00",
+      "discovered": "2026-12-19T10:55:26.299221+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7764,7 +7764,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.339789+00:00",
+      "discovered": "2026-12-19T10:55:26.299198+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7815,7 +7815,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.339612+00:00",
+      "discovered": "2026-12-19T10:55:26.299109+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7866,7 +7866,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979719+00:00",
+      "discovered": "2026-12-19T10:55:24.192663+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7915,7 +7915,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979625+00:00",
+      "discovered": "2026-12-19T10:55:24.192599+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -7964,7 +7964,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.345381+00:00",
+      "discovered": "2026-12-19T10:55:23.543129+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8013,7 +8013,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.345341+00:00",
+      "discovered": "2026-12-19T10:55:23.543107+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8062,7 +8062,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.345184+00:00",
+      "discovered": "2026-12-19T10:55:23.543024+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8111,7 +8111,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.345142+00:00",
+      "discovered": "2026-12-19T10:55:23.543004+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8160,7 +8160,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.344675+00:00",
+      "discovered": "2026-12-19T10:55:23.542734+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8209,7 +8209,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.344116+00:00",
+      "discovered": "2026-12-19T10:55:23.542441+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8258,7 +8258,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.344054+00:00",
+      "discovered": "2026-12-19T10:55:23.542406+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8307,7 +8307,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.343105+00:00",
+      "discovered": "2026-12-19T10:55:23.541640+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8356,7 +8356,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.342864+00:00",
+      "discovered": "2026-12-19T10:55:23.541493+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8405,7 +8405,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657308+00:00",
+      "discovered": "2026-12-19T10:55:22.248711+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8454,7 +8454,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.656839+00:00",
+      "discovered": "2026-12-19T10:55:22.248481+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8503,7 +8503,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.385290+00:00",
+      "discovered": "2026-12-19T10:55:38.867983+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8552,7 +8552,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.383989+00:00",
+      "discovered": "2026-12-19T10:55:38.867294+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8601,7 +8601,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.383928+00:00",
+      "discovered": "2026-12-19T10:55:38.867261+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8650,7 +8650,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:30.383695+00:00",
+      "discovered": "2026-12-19T10:55:38.867133+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8699,7 +8699,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.344605+00:00",
+      "discovered": "2026-12-19T10:55:23.542696+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8748,7 +8748,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.344517+00:00",
+      "discovered": "2026-12-19T10:55:23.542652+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8797,7 +8797,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.344295+00:00",
+      "discovered": "2026-12-19T10:55:23.542543+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8846,7 +8846,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.344163+00:00",
+      "discovered": "2026-12-19T10:55:23.542466+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8895,7 +8895,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657908+00:00",
+      "discovered": "2026-12-19T10:55:22.249020+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8944,7 +8944,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657832+00:00",
+      "discovered": "2026-12-19T10:55:22.248980+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -8993,7 +8993,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657689+00:00",
+      "discovered": "2026-12-19T10:55:22.248908+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9042,7 +9042,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657642+00:00",
+      "discovered": "2026-12-19T10:55:22.248885+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9091,7 +9091,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657527+00:00",
+      "discovered": "2026-12-19T10:55:22.248816+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9140,7 +9140,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657147+00:00",
+      "discovered": "2026-12-19T10:55:22.248633+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9189,7 +9189,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.657074+00:00",
+      "discovered": "2026-12-19T10:55:22.248603+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9238,7 +9238,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:18.656887+00:00",
+      "discovered": "2026-12-19T10:55:22.248506+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9287,7 +9287,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.647229+00:00",
+      "discovered": "2026-12-19T10:55:21.010656+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9336,7 +9336,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.647188+00:00",
+      "discovered": "2026-12-19T10:55:21.010636+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9385,7 +9385,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.647032+00:00",
+      "discovered": "2026-12-19T10:55:21.010555+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9434,7 +9434,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.646985+00:00",
+      "discovered": "2026-12-19T10:55:21.010534+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9483,7 +9483,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.646475+00:00",
+      "discovered": "2026-12-19T10:55:21.010245+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9534,7 +9534,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.646349+00:00",
+      "discovered": "2026-12-19T10:55:21.010190+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9583,7 +9583,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.646289+00:00",
+      "discovered": "2026-12-19T10:55:21.010161+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9632,7 +9632,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.646226+00:00",
+      "discovered": "2026-12-19T10:55:21.010129+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9681,7 +9681,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.646100+00:00",
+      "discovered": "2026-12-19T10:55:21.010060+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9730,7 +9730,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.645552+00:00",
+      "discovered": "2026-12-19T10:55:21.009770+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9779,7 +9779,56 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:17.645309+00:00",
+      "discovered": "2026-12-19T10:55:21.009636+00:00",
+      "status": "new",
+      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
+      "negotiation_intelligence": {
+        "signals": [],
+        "investor_mandate": "Unmatched; check investor-specific requirements",
+        "asking_price_gbp": null,
+        "opening_offer_gbp": null,
+        "maximum_offer_gbp": null,
+        "verified_resale_value_gbp": null,
+        "refurbishment_gbp": null,
+        "contingency_gbp": null,
+        "finance_and_holding_gbp": null,
+        "purchase_and_sale_costs_gbp": null,
+        "investor_profit_gbp": null,
+        "sourcing_fee_gbp": null,
+        "verification": "Unverified; do not infer offers, valuations or profits from search text",
+        "research_steps": [
+          "Historical listings and price changes",
+          "Legal holds, title and defects",
+          "Independently evidenced sold comparables",
+          "Full refurbishment, taxes, finance and exit costs",
+          "Investor mandate and maximum viable acquisition price",
+          "Agent negotiation and counteroffer potential"
+        ],
+        "agent_contacted": false,
+        "offer_sent": false,
+        "investor_release_approved": false,
+        "deadline_rule": "Expired deadline does not establish sold status",
+        "negotiation_status": "Investigation candidate; no authorised offer"
+      }
+    },
+    {
+      "id": "118a8e20c85a4be6",
+      "title": "Bidding Opens 28/01 12:00 (GMT) Subject to confirmation Eccleston Square, London, SW1V, United Kingdom Guide Price £1,000,000 Superb three bedroom garden flat with spacious reception room and private garden, share of fre",
+      "url": "https://bidx1.com/en/en-gb/auction/property/109634",
+      "source": "BidX1 UK",
+      "country": "UK",
+      "category": "auction",
+      "score": 23,
+      "commercial_score": 33,
+      "tier": "WATCH",
+      "signals": [
+        "auction"
+      ],
+      "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
+      "evidence_confidence": "Low",
+      "estimated_fee_gbp": 0,
+      "repeat_signal": true,
+      "discovered": "2026-12-19T10:55:44.982215+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9828,7 +9877,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.485844+00:00",
+      "discovered": "2026-12-19T10:55:44.982084+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9877,7 +9926,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.485767+00:00",
+      "discovered": "2026-12-19T10:55:44.982042+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9926,7 +9975,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.485690+00:00",
+      "discovered": "2026-12-19T10:55:44.981999+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -9975,7 +10024,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.485413+00:00",
+      "discovered": "2026-12-19T10:55:44.981866+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10024,7 +10073,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.485333+00:00",
+      "discovered": "2026-12-19T10:55:44.981823+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10073,7 +10122,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.485255+00:00",
+      "discovered": "2026-12-19T10:55:44.981783+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10122,7 +10171,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.485174+00:00",
+      "discovered": "2026-12-19T10:55:44.981741+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10171,7 +10220,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.485091+00:00",
+      "discovered": "2026-12-19T10:55:44.981696+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10220,7 +10269,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.485013+00:00",
+      "discovered": "2026-12-19T10:55:44.981652+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10269,7 +10318,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.484931+00:00",
+      "discovered": "2026-12-19T10:55:44.981605+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10318,7 +10367,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.484851+00:00",
+      "discovered": "2026-12-19T10:55:44.981562+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10367,7 +10416,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.484769+00:00",
+      "discovered": "2026-12-19T10:55:44.981522+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10416,7 +10465,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.484595+00:00",
+      "discovered": "2026-12-19T10:55:44.981429+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10465,7 +10514,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.484370+00:00",
+      "discovered": "2026-12-19T10:55:44.981326+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10514,7 +10563,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.484291+00:00",
+      "discovered": "2026-12-19T10:55:44.981284+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10563,7 +10612,56 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.484038+00:00",
+      "discovered": "2026-12-19T10:55:44.981193+00:00",
+      "status": "new",
+      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
+      "negotiation_intelligence": {
+        "signals": [],
+        "investor_mandate": "Unmatched; check investor-specific requirements",
+        "asking_price_gbp": null,
+        "opening_offer_gbp": null,
+        "maximum_offer_gbp": null,
+        "verified_resale_value_gbp": null,
+        "refurbishment_gbp": null,
+        "contingency_gbp": null,
+        "finance_and_holding_gbp": null,
+        "purchase_and_sale_costs_gbp": null,
+        "investor_profit_gbp": null,
+        "sourcing_fee_gbp": null,
+        "verification": "Unverified; do not infer offers, valuations or profits from search text",
+        "research_steps": [
+          "Historical listings and price changes",
+          "Legal holds, title and defects",
+          "Independently evidenced sold comparables",
+          "Full refurbishment, taxes, finance and exit costs",
+          "Investor mandate and maximum viable acquisition price",
+          "Agent negotiation and counteroffer potential"
+        ],
+        "agent_contacted": false,
+        "offer_sent": false,
+        "investor_release_approved": false,
+        "deadline_rule": "Expired deadline does not establish sold status",
+        "negotiation_status": "Investigation candidate; no authorised offer"
+      }
+    },
+    {
+      "id": "deb27dfaa65b57ef",
+      "title": "Bidding Opens 28/01 12:00 (GMT) Subject to confirmation Bedford Road, London, SW4, United Kingdom Guide Price £430,000 Well presented two bedroom flat with a private roof terrace, leasehold. 2 Beds 1 Bath Flat Residentia",
+      "url": "https://bidx1.com/en/en-gb/auction/property/111827",
+      "source": "BidX1 UK",
+      "country": "UK",
+      "category": "auction",
+      "score": 23,
+      "commercial_score": 33,
+      "tier": "WATCH",
+      "signals": [
+        "auction"
+      ],
+      "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
+      "evidence_confidence": "Low",
+      "estimated_fee_gbp": 0,
+      "repeat_signal": true,
+      "discovered": "2026-12-19T10:55:44.981051+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10612,7 +10710,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.483334+00:00",
+      "discovered": "2026-12-19T10:55:44.980769+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10661,7 +10759,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.483227+00:00",
+      "discovered": "2026-12-19T10:55:44.980705+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10710,7 +10808,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.772759+00:00",
+      "discovered": "2026-12-19T10:55:30.746607+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10759,7 +10857,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.772717+00:00",
+      "discovered": "2026-12-19T10:55:30.746587+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10808,7 +10906,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.772636+00:00",
+      "discovered": "2026-12-19T10:55:30.746545+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10857,7 +10955,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.772593+00:00",
+      "discovered": "2026-12-19T10:55:30.746525+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10906,7 +11004,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.772527+00:00",
+      "discovered": "2026-12-19T10:55:30.746491+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -10955,7 +11053,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.771899+00:00",
+      "discovered": "2026-12-19T10:55:30.746139+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11004,7 +11102,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.771857+00:00",
+      "discovered": "2026-12-19T10:55:30.746117+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11053,7 +11151,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.771814+00:00",
+      "discovered": "2026-12-19T10:55:30.746096+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11102,7 +11200,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.771770+00:00",
+      "discovered": "2026-12-19T10:55:30.746074+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11151,7 +11249,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.771563+00:00",
+      "discovered": "2026-12-19T10:55:30.745963+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11200,7 +11298,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.771394+00:00",
+      "discovered": "2026-12-19T10:55:30.745889+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11249,7 +11347,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.771281+00:00",
+      "discovered": "2026-12-19T10:55:30.745836+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11298,7 +11396,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.771127+00:00",
+      "discovered": "2026-12-19T10:55:30.745753+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11347,7 +11445,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.770812+00:00",
+      "discovered": "2026-12-19T10:55:30.745568+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11396,7 +11494,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769387+00:00",
+      "discovered": "2026-12-19T10:55:30.744816+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11445,7 +11543,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769346+00:00",
+      "discovered": "2026-12-19T10:55:30.744794+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11494,7 +11592,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769303+00:00",
+      "discovered": "2026-12-19T10:55:30.744772+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11543,7 +11641,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769259+00:00",
+      "discovered": "2026-12-19T10:55:30.744751+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11592,7 +11690,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769210+00:00",
+      "discovered": "2026-12-19T10:55:30.744727+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11641,7 +11739,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769164+00:00",
+      "discovered": "2026-12-19T10:55:30.744704+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11690,7 +11788,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769118+00:00",
+      "discovered": "2026-12-19T10:55:30.744681+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11739,7 +11837,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769072+00:00",
+      "discovered": "2026-12-19T10:55:30.744657+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11788,7 +11886,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769023+00:00",
+      "discovered": "2026-12-19T10:55:30.744631+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11837,7 +11935,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.768972+00:00",
+      "discovered": "2026-12-19T10:55:30.744604+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11886,7 +11984,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.768926+00:00",
+      "discovered": "2026-12-19T10:55:30.744579+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11935,7 +12033,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.768876+00:00",
+      "discovered": "2026-12-19T10:55:30.744553+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -11984,7 +12082,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.768825+00:00",
+      "discovered": "2026-12-19T10:55:30.744524+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12033,7 +12131,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.768776+00:00",
+      "discovered": "2026-12-19T10:55:30.744499+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12082,7 +12180,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.768632+00:00",
+      "discovered": "2026-12-19T10:55:30.744411+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12131,7 +12229,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.253546+00:00",
+      "discovered": "2026-12-19T10:55:27.805160+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12180,7 +12278,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.253495+00:00",
+      "discovered": "2026-12-19T10:55:27.805138+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12229,7 +12327,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.253443+00:00",
+      "discovered": "2026-12-19T10:55:27.805117+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12278,7 +12376,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.253380+00:00",
+      "discovered": "2026-12-19T10:55:27.805095+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12327,7 +12425,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.253333+00:00",
+      "discovered": "2026-12-19T10:55:27.805071+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12376,7 +12474,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.253000+00:00",
+      "discovered": "2026-12-19T10:55:27.804899+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12425,7 +12523,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.252741+00:00",
+      "discovered": "2026-12-19T10:55:27.804760+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12474,7 +12572,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.252633+00:00",
+      "discovered": "2026-12-19T10:55:27.804702+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12523,7 +12621,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.252590+00:00",
+      "discovered": "2026-12-19T10:55:27.804681+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12572,7 +12670,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.252411+00:00",
+      "discovered": "2026-12-19T10:55:27.804597+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12621,7 +12719,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.250783+00:00",
+      "discovered": "2026-12-19T10:55:27.803711+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12672,7 +12770,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.250608+00:00",
+      "discovered": "2026-12-19T10:55:27.803620+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12721,7 +12819,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.250559+00:00",
+      "discovered": "2026-12-19T10:55:27.803595+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12770,7 +12868,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.250503+00:00",
+      "discovered": "2026-12-19T10:55:27.803570+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12819,7 +12917,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.250453+00:00",
+      "discovered": "2026-12-19T10:55:27.803547+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12868,7 +12966,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.250389+00:00",
+      "discovered": "2026-12-19T10:55:27.803522+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12917,7 +13015,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.250337+00:00",
+      "discovered": "2026-12-19T10:55:27.803495+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -12966,7 +13064,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.250110+00:00",
+      "discovered": "2026-12-19T10:55:27.803346+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13016,7 +13114,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979102+00:00",
+      "discovered": "2026-12-19T10:55:24.192338+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13065,7 +13163,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:20.584875+00:00",
+      "discovered": "2026-12-19T10:55:24.816033+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13114,7 +13212,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:20.584818+00:00",
+      "discovered": "2026-12-19T10:55:24.816005+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13147,57 +13245,8 @@
       }
     },
     {
-      "id": "118a8e20c85a4be6",
-      "title": "Bidding Opens 28/01 12:00 (GMT) Subject to confirmation Eccleston Square, London, SW1V, United Kingdom Guide Price £1,000,000 Superb three bedroom garden flat with spacious reception room and private garden, share of fre",
-      "url": "https://bidx1.com/en/en-gb/auction/property/109634",
-      "source": "BidX1 UK",
-      "country": "UK",
-      "category": "auction",
-      "score": 23,
-      "commercial_score": 31,
-      "tier": "WATCH",
-      "signals": [
-        "auction"
-      ],
-      "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
-      "evidence_confidence": "Low",
-      "estimated_fee_gbp": 0,
-      "repeat_signal": false,
-      "discovered": "2026-12-18T11:30:35.486083+00:00",
-      "status": "new",
-      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
-      "negotiation_intelligence": {
-        "signals": [],
-        "investor_mandate": "Unmatched; check investor-specific requirements",
-        "asking_price_gbp": null,
-        "opening_offer_gbp": null,
-        "maximum_offer_gbp": null,
-        "verified_resale_value_gbp": null,
-        "refurbishment_gbp": null,
-        "contingency_gbp": null,
-        "finance_and_holding_gbp": null,
-        "purchase_and_sale_costs_gbp": null,
-        "investor_profit_gbp": null,
-        "sourcing_fee_gbp": null,
-        "verification": "Unverified; do not infer offers, valuations or profits from search text",
-        "research_steps": [
-          "Historical listings and price changes",
-          "Legal holds, title and defects",
-          "Independently evidenced sold comparables",
-          "Full refurbishment, taxes, finance and exit costs",
-          "Investor mandate and maximum viable acquisition price",
-          "Agent negotiation and counteroffer potential"
-        ],
-        "agent_contacted": false,
-        "offer_sent": false,
-        "investor_release_approved": false,
-        "deadline_rule": "Expired deadline does not establish sold status",
-        "negotiation_status": "Investigation candidate; no authorised offer"
-      }
-    },
-    {
-      "id": "d4ce89aa6d870224",
-      "title": "Bidding Closes in 39 days at 12:00 (GMT) Conditional Auction 22 Halcyon Road, Oxton, Wirral, CH41 2UQ, United Kingdom Accepting Bids Offered by secure conditional sale 3 Beds 1 Bath Terraced House Residential Auction",
+      "id": "b5135c15574e3f1f",
+      "title": "Bidding Closes in 38 days at 12:00 (GMT) Conditional Auction 22 Halcyon Road, Oxton, Wirral, CH41 2UQ, United Kingdom Accepting Bids Offered by secure conditional sale 3 Beds 1 Bath Terraced House Residential Auction",
       "url": "https://bidx1.com/en/en-gb/auction/property/110050",
       "source": "BidX1 UK",
       "country": "UK",
@@ -13212,56 +13261,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": false,
-      "discovered": "2026-12-18T11:30:35.486001+00:00",
-      "status": "new",
-      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
-      "negotiation_intelligence": {
-        "signals": [],
-        "investor_mandate": "Unmatched; check investor-specific requirements",
-        "asking_price_gbp": null,
-        "opening_offer_gbp": null,
-        "maximum_offer_gbp": null,
-        "verified_resale_value_gbp": null,
-        "refurbishment_gbp": null,
-        "contingency_gbp": null,
-        "finance_and_holding_gbp": null,
-        "purchase_and_sale_costs_gbp": null,
-        "investor_profit_gbp": null,
-        "sourcing_fee_gbp": null,
-        "verification": "Unverified; do not infer offers, valuations or profits from search text",
-        "research_steps": [
-          "Historical listings and price changes",
-          "Legal holds, title and defects",
-          "Independently evidenced sold comparables",
-          "Full refurbishment, taxes, finance and exit costs",
-          "Investor mandate and maximum viable acquisition price",
-          "Agent negotiation and counteroffer potential"
-        ],
-        "agent_contacted": false,
-        "offer_sent": false,
-        "investor_release_approved": false,
-        "deadline_rule": "Expired deadline does not establish sold status",
-        "negotiation_status": "Investigation candidate; no authorised offer"
-      }
-    },
-    {
-      "id": "deb27dfaa65b57ef",
-      "title": "Bidding Opens 28/01 12:00 (GMT) Subject to confirmation Bedford Road, London, SW4, United Kingdom Guide Price £430,000 Well presented two bedroom flat with a private roof terrace, leasehold. 2 Beds 1 Bath Flat Residentia",
-      "url": "https://bidx1.com/en/en-gb/auction/property/111827",
-      "source": "BidX1 UK",
-      "country": "UK",
-      "category": "auction",
-      "score": 23,
-      "commercial_score": 31,
-      "tier": "WATCH",
-      "signals": [
-        "auction"
-      ],
-      "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
-      "evidence_confidence": "Low",
-      "estimated_fee_gbp": 0,
-      "repeat_signal": false,
-      "discovered": "2026-12-18T11:30:35.483781+00:00",
+      "discovered": "2026-12-19T10:55:44.982169+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13311,7 +13311,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.770179+00:00",
+      "discovered": "2026-12-19T10:55:30.745225+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13361,7 +13361,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769735+00:00",
+      "discovered": "2026-12-19T10:55:30.744981+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13411,7 +13411,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769691+00:00",
+      "discovered": "2026-12-19T10:55:30.744958+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13461,7 +13461,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769647+00:00",
+      "discovered": "2026-12-19T10:55:30.744936+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13511,7 +13511,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769602+00:00",
+      "discovered": "2026-12-19T10:55:30.744912+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13561,7 +13561,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:25.769555+00:00",
+      "discovered": "2026-12-19T10:55:30.744888+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13611,7 +13611,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.251200+00:00",
+      "discovered": "2026-12-19T10:55:27.803928+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13661,7 +13661,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.251153+00:00",
+      "discovered": "2026-12-19T10:55:27.803903+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13710,7 +13710,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:20.583881+00:00",
+      "discovered": "2026-12-19T10:55:24.815503+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13759,7 +13759,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:20.583378+00:00",
+      "discovered": "2026-12-19T10:55:24.815239+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13808,7 +13808,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:20.583104+00:00",
+      "discovered": "2026-12-19T10:55:24.815074+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13857,7 +13857,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.435647+00:00",
+      "discovered": "2026-12-19T10:55:34.058335+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13906,7 +13906,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.435434+00:00",
+      "discovered": "2026-12-19T10:55:34.058224+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -13955,7 +13955,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.435317+00:00",
+      "discovered": "2026-12-19T10:55:34.058166+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14004,7 +14004,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.435276+00:00",
+      "discovered": "2026-12-19T10:55:34.058145+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14053,7 +14053,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.435190+00:00",
+      "discovered": "2026-12-19T10:55:34.058100+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14102,7 +14102,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.435097+00:00",
+      "discovered": "2026-12-19T10:55:34.058054+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14151,7 +14151,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.434981+00:00",
+      "discovered": "2026-12-19T10:55:34.057994+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14200,7 +14200,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.434906+00:00",
+      "discovered": "2026-12-19T10:55:34.057954+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14249,7 +14249,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.434810+00:00",
+      "discovered": "2026-12-19T10:55:34.057902+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14298,7 +14298,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.434685+00:00",
+      "discovered": "2026-12-19T10:55:34.057832+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14347,7 +14347,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.434292+00:00",
+      "discovered": "2026-12-19T10:55:34.057630+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14396,7 +14396,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.434224+00:00",
+      "discovered": "2026-12-19T10:55:34.057593+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14445,7 +14445,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.433967+00:00",
+      "discovered": "2026-12-19T10:55:34.057444+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14494,7 +14494,56 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:28.433855+00:00",
+      "discovered": "2026-12-19T10:55:34.057354+00:00",
+      "status": "new",
+      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
+      "negotiation_intelligence": {
+        "signals": [],
+        "investor_mandate": "Unmatched; check investor-specific requirements",
+        "asking_price_gbp": null,
+        "opening_offer_gbp": null,
+        "maximum_offer_gbp": null,
+        "verified_resale_value_gbp": null,
+        "refurbishment_gbp": null,
+        "contingency_gbp": null,
+        "finance_and_holding_gbp": null,
+        "purchase_and_sale_costs_gbp": null,
+        "investor_profit_gbp": null,
+        "sourcing_fee_gbp": null,
+        "verification": "Unverified; do not infer offers, valuations or profits from search text",
+        "research_steps": [
+          "Historical listings and price changes",
+          "Legal holds, title and defects",
+          "Independently evidenced sold comparables",
+          "Full refurbishment, taxes, finance and exit costs",
+          "Investor mandate and maximum viable acquisition price",
+          "Agent negotiation and counteroffer potential"
+        ],
+        "agent_contacted": false,
+        "offer_sent": false,
+        "investor_release_approved": false,
+        "deadline_rule": "Expired deadline does not establish sold status",
+        "negotiation_status": "Investigation candidate; no authorised offer"
+      }
+    },
+    {
+      "id": "091887ba6b283f55",
+      "title": "Get involved",
+      "url": "https://www.gov.uk/government/get-involved",
+      "source": "Bona Vacantia",
+      "country": "UK",
+      "category": "ownerless-assets",
+      "score": 23,
+      "commercial_score": 30,
+      "tier": "WATCH",
+      "signals": [
+        "government"
+      ],
+      "next_action": "Open source evidence, verify commercial facts and decide whether to promote to due diligence.",
+      "evidence_confidence": "Low",
+      "estimated_fee_gbp": 0,
+      "repeat_signal": true,
+      "discovered": "2026-12-19T10:55:26.300194+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14543,7 +14592,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.341683+00:00",
+      "discovered": "2026-12-19T10:55:26.300172+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14592,7 +14641,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340889+00:00",
+      "discovered": "2026-12-19T10:55:26.299745+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14641,7 +14690,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340770+00:00",
+      "discovered": "2026-12-19T10:55:26.299684+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14690,7 +14739,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340732+00:00",
+      "discovered": "2026-12-19T10:55:26.299665+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14739,7 +14788,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340693+00:00",
+      "discovered": "2026-12-19T10:55:26.299645+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14788,7 +14837,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340654+00:00",
+      "discovered": "2026-12-19T10:55:26.299626+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14837,7 +14886,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340615+00:00",
+      "discovered": "2026-12-19T10:55:26.299607+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14886,7 +14935,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340573+00:00",
+      "discovered": "2026-12-19T10:55:26.299586+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14935,7 +14984,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.340526+00:00",
+      "discovered": "2026-12-19T10:55:26.299564+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -14984,7 +15033,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.339484+00:00",
+      "discovered": "2026-12-19T10:55:26.299045+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15033,7 +15082,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.339105+00:00",
+      "discovered": "2026-12-19T10:55:26.298854+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15082,7 +15131,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.339045+00:00",
+      "discovered": "2026-12-19T10:55:26.298821+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15131,7 +15180,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:21.338828+00:00",
+      "discovered": "2026-12-19T10:55:26.298709+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15180,7 +15229,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979577+00:00",
+      "discovered": "2026-12-19T10:55:24.192573+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15229,7 +15278,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979519+00:00",
+      "discovered": "2026-12-19T10:55:24.192544+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15278,7 +15327,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979473+00:00",
+      "discovered": "2026-12-19T10:55:24.192523+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15327,7 +15376,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979392+00:00",
+      "discovered": "2026-12-19T10:55:24.192492+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15376,7 +15425,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979330+00:00",
+      "discovered": "2026-12-19T10:55:24.192460+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15425,7 +15474,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979289+00:00",
+      "discovered": "2026-12-19T10:55:24.192441+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15474,7 +15523,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979248+00:00",
+      "discovered": "2026-12-19T10:55:24.192420+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15523,7 +15572,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979204+00:00",
+      "discovered": "2026-12-19T10:55:24.192390+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15572,7 +15621,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979142+00:00",
+      "discovered": "2026-12-19T10:55:24.192358+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15621,7 +15670,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979058+00:00",
+      "discovered": "2026-12-19T10:55:24.192315+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15670,7 +15719,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.979019+00:00",
+      "discovered": "2026-12-19T10:55:24.192296+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15719,7 +15768,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.978951+00:00",
+      "discovered": "2026-12-19T10:55:24.192260+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15768,7 +15817,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.978907+00:00",
+      "discovered": "2026-12-19T10:55:24.192237+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15817,7 +15866,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.978821+00:00",
+      "discovered": "2026-12-19T10:55:24.192193+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15866,7 +15915,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.978779+00:00",
+      "discovered": "2026-12-19T10:55:24.192172+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15915,7 +15964,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.978734+00:00",
+      "discovered": "2026-12-19T10:55:24.192147+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -15964,7 +16013,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.978566+00:00",
+      "discovered": "2026-12-19T10:55:24.192059+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16013,7 +16062,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.978500+00:00",
+      "discovered": "2026-12-19T10:55:24.192021+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16062,7 +16111,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:19.978436+00:00",
+      "discovered": "2026-12-19T10:55:24.191977+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16111,7 +16160,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.256366+00:00",
+      "discovered": "2026-12-19T10:55:42.114600+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16160,7 +16209,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.253753+00:00",
+      "discovered": "2026-12-19T10:55:42.113219+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16209,7 +16258,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.253720+00:00",
+      "discovered": "2026-12-19T10:55:42.113201+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16258,7 +16307,56 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:33.252998+00:00",
+      "discovered": "2026-12-19T10:55:42.112812+00:00",
+      "status": "new",
+      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
+      "negotiation_intelligence": {
+        "signals": [],
+        "investor_mandate": "Unmatched; check investor-specific requirements",
+        "asking_price_gbp": null,
+        "opening_offer_gbp": null,
+        "maximum_offer_gbp": null,
+        "verified_resale_value_gbp": null,
+        "refurbishment_gbp": null,
+        "contingency_gbp": null,
+        "finance_and_holding_gbp": null,
+        "purchase_and_sale_costs_gbp": null,
+        "investor_profit_gbp": null,
+        "sourcing_fee_gbp": null,
+        "verification": "Unverified; do not infer offers, valuations or profits from search text",
+        "research_steps": [
+          "Historical listings and price changes",
+          "Legal holds, title and defects",
+          "Independently evidenced sold comparables",
+          "Full refurbishment, taxes, finance and exit costs",
+          "Investor mandate and maximum viable acquisition price",
+          "Agent negotiation and counteroffer potential"
+        ],
+        "agent_contacted": false,
+        "offer_sent": false,
+        "investor_release_approved": false,
+        "deadline_rule": "Expired deadline does not establish sold status",
+        "negotiation_status": "Investigation candidate; no authorised offer"
+      }
+    },
+    {
+      "id": "8877ebcef489fbe5",
+      "title": "Student Accommodation",
+      "url": "https://www.allsop.co.uk/sectors/student-accommodation/",
+      "source": "Allsop Auctions",
+      "country": "UK",
+      "category": "auction",
+      "score": 21,
+      "commercial_score": 28,
+      "tier": "WATCH",
+      "signals": [
+        "mod"
+      ],
+      "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
+      "evidence_confidence": "Low",
+      "estimated_fee_gbp": 0,
+      "repeat_signal": true,
+      "discovered": "2026-12-19T10:55:30.745455+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16307,56 +16405,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.253950+00:00",
-      "status": "new",
-      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
-      "negotiation_intelligence": {
-        "signals": [],
-        "investor_mandate": "Unmatched; check investor-specific requirements",
-        "asking_price_gbp": null,
-        "opening_offer_gbp": null,
-        "maximum_offer_gbp": null,
-        "verified_resale_value_gbp": null,
-        "refurbishment_gbp": null,
-        "contingency_gbp": null,
-        "finance_and_holding_gbp": null,
-        "purchase_and_sale_costs_gbp": null,
-        "investor_profit_gbp": null,
-        "sourcing_fee_gbp": null,
-        "verification": "Unverified; do not infer offers, valuations or profits from search text",
-        "research_steps": [
-          "Historical listings and price changes",
-          "Legal holds, title and defects",
-          "Independently evidenced sold comparables",
-          "Full refurbishment, taxes, finance and exit costs",
-          "Investor mandate and maximum viable acquisition price",
-          "Agent negotiation and counteroffer potential"
-        ],
-        "agent_contacted": false,
-        "offer_sent": false,
-        "investor_release_approved": false,
-        "deadline_rule": "Expired deadline does not establish sold status",
-        "negotiation_status": "Investigation candidate; no authorised offer"
-      }
-    },
-    {
-      "id": "091887ba6b283f55",
-      "title": "Get involved",
-      "url": "https://www.gov.uk/government/get-involved",
-      "source": "Bona Vacantia",
-      "country": "UK",
-      "category": "ownerless-assets",
-      "score": 23,
-      "commercial_score": 28,
-      "tier": "WATCH",
-      "signals": [
-        "government"
-      ],
-      "next_action": "Open source evidence, verify commercial facts and decide whether to promote to due diligence.",
-      "evidence_confidence": "Low",
-      "estimated_fee_gbp": 0,
-      "repeat_signal": false,
-      "discovered": "2026-12-18T11:30:21.341730+00:00",
+      "discovered": "2026-12-19T10:55:27.805380+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16405,7 +16454,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.486912+00:00",
+      "discovered": "2026-12-19T10:55:44.982668+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16454,7 +16503,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:35.483454+00:00",
+      "discovered": "2026-12-19T10:55:44.980821+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16503,7 +16552,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.254000+00:00",
+      "discovered": "2026-12-19T10:55:27.805414+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16552,7 +16601,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.251351+00:00",
+      "discovered": "2026-12-19T10:55:27.804005+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16601,7 +16650,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.251105+00:00",
+      "discovered": "2026-12-19T10:55:27.803877+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16650,7 +16699,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.251008+00:00",
+      "discovered": "2026-12-19T10:55:27.803830+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16699,7 +16748,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.250958+00:00",
+      "discovered": "2026-12-19T10:55:27.803804+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16748,7 +16797,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.250736+00:00",
+      "discovered": "2026-12-19T10:55:27.803687+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16797,7 +16846,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:23.250687+00:00",
+      "discovered": "2026-12-19T10:55:27.803661+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16846,7 +16895,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:20.584053+00:00",
+      "discovered": "2026-12-19T10:55:24.815597+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16895,7 +16944,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:20.583696+00:00",
+      "discovered": "2026-12-19T10:55:24.815406+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -16944,56 +16993,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:31.393316+00:00",
-      "status": "new",
-      "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
-      "negotiation_intelligence": {
-        "signals": [],
-        "investor_mandate": "Unmatched; check investor-specific requirements",
-        "asking_price_gbp": null,
-        "opening_offer_gbp": null,
-        "maximum_offer_gbp": null,
-        "verified_resale_value_gbp": null,
-        "refurbishment_gbp": null,
-        "contingency_gbp": null,
-        "finance_and_holding_gbp": null,
-        "purchase_and_sale_costs_gbp": null,
-        "investor_profit_gbp": null,
-        "sourcing_fee_gbp": null,
-        "verification": "Unverified; do not infer offers, valuations or profits from search text",
-        "research_steps": [
-          "Historical listings and price changes",
-          "Legal holds, title and defects",
-          "Independently evidenced sold comparables",
-          "Full refurbishment, taxes, finance and exit costs",
-          "Investor mandate and maximum viable acquisition price",
-          "Agent negotiation and counteroffer potential"
-        ],
-        "agent_contacted": false,
-        "offer_sent": false,
-        "investor_release_approved": false,
-        "deadline_rule": "Expired deadline does not establish sold status",
-        "negotiation_status": "Investigation candidate; no authorised offer"
-      }
-    },
-    {
-      "id": "8877ebcef489fbe5",
-      "title": "Student Accommodation",
-      "url": "https://www.allsop.co.uk/sectors/student-accommodation/",
-      "source": "Allsop Auctions",
-      "country": "UK",
-      "category": "auction",
-      "score": 21,
-      "commercial_score": 26,
-      "tier": "WATCH",
-      "signals": [
-        "mod"
-      ],
-      "next_action": "Check catalogue, legal pack, guide price, auction date and unsold/withdrawn status.",
-      "evidence_confidence": "Low",
-      "estimated_fee_gbp": 0,
-      "repeat_signal": false,
-      "discovered": "2026-12-18T11:30:25.770605+00:00",
+      "discovered": "2026-12-19T10:55:40.022479+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -17043,7 +17043,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:31.392864+00:00",
+      "discovered": "2026-12-19T10:55:40.022221+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -17092,7 +17092,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:31.393123+00:00",
+      "discovered": "2026-12-19T10:55:40.022367+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -17141,7 +17141,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:31.393389+00:00",
+      "discovered": "2026-12-19T10:55:40.022517+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -17190,7 +17190,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:31.393215+00:00",
+      "discovered": "2026-12-19T10:55:40.022426+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -17239,7 +17239,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:31.393069+00:00",
+      "discovered": "2026-12-19T10:55:40.022337+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -17288,7 +17288,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:31.393014+00:00",
+      "discovered": "2026-12-19T10:55:40.022308+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
@@ -17337,7 +17337,7 @@
       "evidence_confidence": "Low",
       "estimated_fee_gbp": 0,
       "repeat_signal": true,
-      "discovered": "2026-12-18T11:30:31.392794+00:00",
+      "discovered": "2026-12-19T10:55:40.022169+00:00",
       "status": "new",
       "evidence": "Public web page link; verify availability, ownership, price, title, planning and buyer fit before treating as a deal.",
       "negotiation_intelligence": {
